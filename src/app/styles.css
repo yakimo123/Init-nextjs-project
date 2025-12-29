@@ -1,0 +1,88 @@
+.plusdark {
+    mix-blend-mode: soft-light;
+}
+
+.animation,
+.animation_layer {
+    height: 100vh; /* full screen mỗi section */
+}
+
+.animation {
+    position: relative;
+    overflow: hidden;
+}
+
+.animation_layer {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100%;
+}
+
+.animateLayer1 {
+    animation: bounceLayer1 6.5s ease-in-out infinite;
+}
+
+.animateLayer2 {
+    animation: bounceLayer2 5s ease-in-out infinite;
+}
+.animateLayer3 {
+    animation: bounceLayer3 5.5s ease-in-out infinite;
+}
+.animateLayer4 {
+    animation: bounceLayer1 6s ease-in-out infinite;
+}
+
+@keyframes bounceLayer1 {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounceLayer2 {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounceLayer3 {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(10px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.custom-marquee .rfm-child {
+    align-self: start;
+}
+
+html {
+    font-size: calc(16 * 100vw / 1920);
+}
+
+@media only screen and (max-width: 1023px) {
+    /* html {
+      font-size: calc(16 * 100vw / 768);
+    } */
+    html {
+        font-size: unset;
+    }
+}

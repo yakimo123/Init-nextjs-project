@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+:root {
+    /* --background: #ffffff;
+    --foreground: #171717; */
+    --background: #0a0a0a;
+    --foreground: #ededed;
+}
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-sans: var(--font-geist-sans);
+    --font-mono: var(--font-geist-mono);
+    --font-main: var(--font-inter);
+}
+
+@theme {
+    --font-main: 'inter', ui-sans-serif, system-ui, sans-serif;
+    --font-comix: 'Comix Loud', ui-sans-serif, system-ui, sans-serif;
+    --breakpoint-3xl: 120rem;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: #0a0a0a;
+        --foreground: #ededed;
+    }
+}
+
+@font-face {
+    font-family: 'Comix Loud';
+    src: url('/fonts/ComixLoud.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    background: var(--background);
+    color: var(--foreground);
+}
+@font-face {
+    font-family: 'Comicoon';
+    src: url('../../public/font/Comicoon-Regular.ttf');
+}
+
+.font-comicoon {
+    font-family: 'Comicoon', Impact, Haettenschweiler, 'Arial Narrow Bold',
+        sans-serif;
+}
+.glow-text {
+    color: #fcf8c9; /* màu chữ */
+
+    text-shadow: 0 6px 13px rgba(0, 0, 0, 0.18), 0 23px 23px rgba(0, 0, 0, 0.15),
+        0 51px 31px rgba(0, 0, 0, 0.09), 0 91px 37px rgba(0, 0, 0, 0.03),
+        0 143px 40px rgba(0, 0, 0, 0);
+}
+body,
+a,
+button {
+    /* cursor: none !important; */
+}
